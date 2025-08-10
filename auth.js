@@ -32,7 +32,7 @@ function handleCredentialResponse(response) {
     }
 
     // Redirigir a la página principal
-    window.location.href = 'inicio.html';
+    window.location.href = 'Inicio.html';
   } catch (err) {
     console.error('Error procesando credencial:', err);
   }
